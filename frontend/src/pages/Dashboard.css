@@ -1,0 +1,215 @@
+.dashboard-container {
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.dashboard-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 2.5rem;
+}
+
+.dashboard-header h1 {
+    font-size: 2.5rem;
+    font-weight: 800;
+    margin: 0;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.subtitle {
+    color: #718096;
+    font-size: 1.1rem;
+    margin: 0.5rem 0 0;
+}
+
+.progress-badge {
+    background: #ebf8ff;
+    color: #3182ce;
+    padding: 0.5rem 1.25rem;
+    border-radius: 2rem;
+    font-weight: 700;
+    font-size: 0.875rem;
+    border: 1px solid #bee3f8;
+}
+
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    grid-template-rows: auto auto;
+    gap: 2rem;
+}
+
+.current-focus,
+.weekly-overview,
+.recommended-resources {
+    background: white;
+    padding: 1.5rem;
+    border-radius: 1.25rem;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.04);
+}
+
+.current-focus {
+    grid-column: 1 / 2;
+}
+
+.focus-card {
+    background: #f7fafc;
+    padding: 1.5rem;
+    border-radius: 1rem;
+    margin-top: 1rem;
+    border: 1px solid #edf2f7;
+}
+
+.focus-card h3 {
+    margin-top: 0;
+    color: #2d3748;
+}
+
+.focus-card ul {
+    padding-left: 1.2rem;
+    color: #4a5568;
+}
+
+.focus-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 1.5rem;
+}
+
+.time-tag {
+    font-size: 0.875rem;
+    color: #718096;
+    background: #edf2f7;
+    padding: 0.25rem 0.75rem;
+    border-radius: 0.5rem;
+}
+
+.weekly-overview {
+    grid-column: 2 / 3;
+    grid-row: 1 / 3;
+}
+
+.timeline {
+    margin-top: 1.5rem;
+    border-left: 2px solid #edf2f7;
+    padding-left: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.timeline-item {
+    position: relative;
+}
+
+.timeline-marker {
+    position: absolute;
+    left: -25px;
+    top: 0;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: #e2e8f0;
+    border: 2px solid white;
+}
+
+.timeline-item.active .timeline-marker {
+    background: #667eea;
+    box-shadow: 0 0 0 4px rgba(102, 126, 234, 0.2);
+}
+
+.timeline-content h4 {
+    margin: 0;
+    font-size: 0.9rem;
+    color: #718096;
+}
+
+.timeline-content p {
+    margin: 0.25rem 0 0;
+    font-weight: 600;
+    color: #2d3748;
+}
+
+.recommended-resources {
+    grid-column: 1 / 2;
+}
+
+.resource-list {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.resource-card {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem;
+    background: #f7fafc;
+    border-radius: 0.75rem;
+    transition: transform 0.2s;
+    cursor: pointer;
+}
+
+.resource-card:hover {
+    transform: translateY(-2px);
+    background: #edf2f7;
+}
+
+.res-icon {
+    font-size: 1.5rem;
+}
+
+.res-info h4 {
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+.res-info p {
+    margin: 0;
+    font-size: 0.75rem;
+    color: #718096;
+}
+
+.btn-small {
+    background: #667eea;
+    color: white;
+    border: none;
+    padding: 0.5rem 1rem;
+    border-radius: 0.5rem;
+    font-size: 0.875rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+/* Empty State */
+.dashboard-empty {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.empty-icon {
+    font-size: 5rem;
+    margin-bottom: 1rem;
+}
+
+.btn-primary {
+    display: inline-block;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 0.75rem 2rem;
+    border-radius: 0.75rem;
+    text-decoration: none;
+    font-weight: 700;
+    margin-top: 1.5rem;
+    box-shadow: 0 4px 14px rgba(102, 126, 234, 0.39);
+}
